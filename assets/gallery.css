@@ -41,7 +41,7 @@
 .photo-prev { left: 10px; }
 .photo-next { right: 10px; }
 .gallery .photo-prev:hover, .gallery .photo-next:hover, .photo-close:hover {
-  color: white;
+  color: var(--on-green);
   background: var(--green);
 }
 .photo-dots { display: flex; justify-content: center; flex-wrap: wrap; }
@@ -72,7 +72,7 @@ html:has(#lightbox[open]) { overflow: hidden; }
 #lightbox .gallery { margin: 0; display: flex; flex-direction: column; height: 100%; padding: 56px 0 12px; }
 #lightbox .photo-stage { flex: 1; min-height: 0; aspect-ratio: auto; background: transparent; }
 #lightbox img { object-fit: contain; cursor: default; }
-#lightbox .photo-caption, #lightbox .photo-dots button { color: var(--paper); }
+#lightbox .photo-caption, #lightbox .photo-dots button { color: #faf9f6; }
 #lightbox .photo-caption { padding: 0 16px; max-height: 20vh; overflow: auto; }
 .photo-close { right: 12px; top: 8px; transform: none; }
 @media print {

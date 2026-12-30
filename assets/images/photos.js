@@ -33,5 +33,16 @@ const experiencePhotos = {
   vietnam: [
     { file: "ibsp-2.webp", alt: "Vietnam IBSP participants" },
     { file: "ibsp-1.webp", alt: "Industry-Based Study Programme in Vietnam" }
+  ],
+  vis: [
+    { file: "vis1.jpg", alt: "Cover slide for the TFSV research project, Virtuele Internationale Samenwerking (VIS)", caption: "Project cover" },
+    { file: "vis2.jpg", alt: "Infographic with the TFSV definition, research question and awareness and familiarity results for THUAS and SUSS", caption: "Research question and early findings" },
+    { file: "vis3.jpg", alt: "Infographic on the prevalence of TFSV at THUAS and SUSS and the emotional impacts respondents reported", caption: "Prevalence and emotional impacts" },
+    { file: "vis4.jpg", alt: "Infographic on low reporting rates, reasons for them and bystander actions, with helpline information", caption: "Reporting barriers and bystander action" },
+    { file: "vis5.jpg", alt: "Two quotations about the VIS project", caption: "Reflections on the project" }
+  ],
+  ttc: [
+    { file: "ttc1.jpg", alt: "Group photo in front of a screen showing The Thriving Collective logo", caption: "Group photo" },
+    { file: "ttc2.jpg", alt: "Group seated in a circle in a meeting room", caption: "Group seated together" }
   ]
 };
