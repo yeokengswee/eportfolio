@@ -14,12 +14,13 @@ main{max-width:760px;margin:0 auto;padding:28px 24px 60px}
 article h2{font:400 1.3rem Georgia,serif;color:#246352;margin:34px 0 10px;line-height:1.3}
 article p{margin:0 0 14px;overflow-wrap:anywhere}
 article h2,header h1,.meta{overflow-wrap:anywhere}
-@media(prefers-color-scheme:dark){body{background:#0f1917;color:#e6efe9}header{background:#16241f;border-color:#2e423c}h1{color:#e6efe9}.meta{color:#a7b9b2}header a,article h2,.meta a{color:#7fc7aa}}.doc-title{font:400 1.5rem Georgia,serif;color:#192b28;margin:0 0 4px;line-height:1.3}.doc-subtitle{color:#52645e;font-size:.9rem;margin:0 0 24px}</style>
+html[data-theme=dark] body{background:#0f1917;color:#e6efe9}html[data-theme=dark] header{background:#16241f;border-color:#2e423c}html[data-theme=dark] h1{color:#e6efe9}html[data-theme=dark] .meta{color:#a7b9b2}html[data-theme=dark] header a,html[data-theme=dark] article h2,html[data-theme=dark] .meta a{color:#7fc7aa}html[data-theme=dark] .doc-title{color:#e6efe9}html[data-theme=dark] .doc-subtitle{color:#a7b9b2}.theme-toggle{margin-top:10px;font:inherit;font-size:.85rem;padding:5px 12px;border:1px solid #246352;border-radius:999px;background:transparent;color:#246352;cursor:pointer}.theme-toggle:hover{background:#246352;color:#fff}html[data-theme=dark] .theme-toggle{border-color:#7fc7aa;color:#7fc7aa}html[data-theme=dark] .theme-toggle:hover{background:#7fc7aa;color:#0f1917}.doc-title{font:400 1.5rem Georgia,serif;color:#192b28;margin:0 0 4px;line-height:1.3}.doc-subtitle{color:#52645e;font-size:.9rem;margin:0 0 24px}</style>
 </head>
 <body>
 <header><a href="../index.html#academic">← Academic work</a>
 <h1>PSS103 · Crime, Justice and Punishment</h1>
 <p class="meta">Text version of the redacted Word document · <a href="pdf/PSS103-GBA01.pdf">Open the redacted PDF</a></p>
+<button type="button" class="theme-toggle" aria-pressed="false">Dark mode</button>
 </header>
 <main>
 <article>
@@ -486,5 +487,20 @@ article h2,header h1,.meta{overflow-wrap:anywhere}
 <p>*Stops recording*</p>
 </article>
 </main>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.querySelector('.theme-toggle');
+  function apply(t){
+    if(t==='dark'){root.setAttribute('data-theme','dark');}else{root.removeAttribute('data-theme');}
+    btn.textContent = t==='dark' ? 'Light mode' : 'Dark mode';
+    btn.setAttribute('aria-pressed', String(t==='dark'));
+  }
+  apply(localStorage.getItem('text-theme')==='dark' ? 'dark' : 'light');
+  btn.addEventListener('click', function(){
+    var next = root.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
+    localStorage.setItem('text-theme', next); apply(next);
+  });
+})();
+</script>
 </body>
 </html>
