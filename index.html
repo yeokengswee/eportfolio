@@ -13,6 +13,13 @@
 @media print{.top,.actions,.footer a{display:none}body{background:white;font-size:11pt;color:black}.wrap{width:100%;max-width:none}.hero,section{padding:24px 0}.hero h1{font-size:35pt}.card,.synthesis,details{break-inside:avoid}details:not([open])>.detail-body{display:block}.work-list details:not([open])>.detail-body{display:block}summary::after{display:none}.work-list{display:block}.work-list details{margin:8px 0}}
 
 .company-logo{display:flex;align-items:center;justify-content:center;width:116px;height:71px;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:white;flex-shrink:0}.company-logo img{width:100%;height:auto;display:block}.company-logo.hmlf img{transform:scale(1.55)}.company-logo.fwd img,.company-logo.pwc img{width:75%}.date-logo{display:flex;flex-direction:column;gap:8px}.preview-actions{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 8px}.preview-actions a{display:inline-flex;align-items:center;min-height:40px;padding:7px 10px;border:1px solid var(--green);border-radius:4px;text-decoration:none;font-size:.82rem;font-weight:650}.preview-actions a.primary{color:white;background:var(--green)}.preview-actions a:hover{text-decoration:underline}.work-list details.doc-preview{background:#f7faf8;border:1px solid var(--line);padding:0 12px;margin:14px 0 8px}.work-list details.doc-preview summary{font-size:.86rem;padding:12px 0;color:var(--green)}.preview-text{max-height:300px;overflow:auto;padding:12px 1px 15px;font-size:.87rem;overflow-wrap:anywhere;color:var(--ink)}.preview-text p{margin:0 0 10px}.preview-text p:last-child{margin:0}.preview-label{color:var(--muted);font-size:.76rem;margin:0 0 7px}.file-note{font-size:.77rem;color:var(--muted);margin-top:8px}.journey li>div:last-child{min-width:0}@media(max-width:690px){.date-logo{flex-direction:row;align-items:center;gap:12px;margin-bottom:10px}.company-logo{width:100px;height:64px}.preview-actions a{flex:1 0 auto;justify-content:center}.preview-text{max-height:250px}}
+.hero-layout{display:flex;align-items:center;gap:4%;max-width:1240px}
+.hero-layout>div{flex:1;min-width:0}
+.hero-portrait{width:34%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}
+@media(max-width:850px){
+  .hero-layout{flex-direction:column;align-items:stretch;gap:32px}
+  .hero-portrait{width:min(70%,320px);align-self:center}
+}
 </style>
 </head>
 <body id="top">
@@ -22,12 +29,14 @@
 <ul><li><a href="#about">About</a></li><li><a href="#global">Global experiences</a></li><li><a href="#work">Internships</a></li><li><a href="#academic">Academic work</a></li><li><a href="#reflection">Reflection</a></li></ul>
 </nav></header>
 <main id="main">
-<div class="hero"><div class="wrap">
-<p class="eyebrow">SUSS ePortfolio · Public Safety and Security</p>
+<div class="hero"><div class="wrap hero-layout">
+<div>
 <h1>Developing a <em>global mindset</em></h1>
 <p class="intro">My journey of connecting academic learning, international exposure and professional practice to become a more adaptable, culturally aware and interdisciplinary security professional.</p>
-<div class="hero-meta"><span>Yeo Keng Swee (KS)</span><span>Bachelor of Public Safety and Security</span><span>Singapore University of Social Sciences</span></div>
+<div class="hero-meta"><span>Yeo Keng Swee</span><span>Bachelor of Public Safety and Security</span><span>Singapore University of Social Sciences</span></div>
 <div class="actions"><a class="button" href="#global">Explore my journey ↓</a><a class="button secondary" href="#academic">View academic work</a></div>
+</div>
+<img class="hero-portrait" src="assets/logos/Profile%20Pic(Green%20Vest).jpeg" alt="Yeo Keng Swee speaking into a microphone">
 </div></div>
 <section id="about"><div class="wrap">
 <h2>My journey</h2><p class="section-intro">I began with a technical background in cybersecurity and digital forensics. At SUSS, I broadened my perspective beyond the technical dimensions of security, towards the regulation, people, institutions and cultures that shape it.</p>
