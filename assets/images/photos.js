@@ -17,15 +17,20 @@ const experiencePhotos = {
     { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" }
   ],
   "hong-kong": [
+    { file: "hksyu 4.jpg", alt: "Hong Kong exchange photo" },
     { file: "group.webp", alt: "Exchange students holding their workshop creations" },
     { file: "night.webp", alt: "Group selfie beside a red Hong Kong taxi at night" },
     { file: "campus.webp", alt: "Keng Swee at the entrance to Hong Kong Shue Yan University" },
-    { file: "china.webp", alt: "Visit to mainland China during the Hong Kong exchange" }
+    { file: "china.webp", alt: "Visit to mainland China during the Hong Kong exchange" },
+    { file: "hksyu 5.jpg", alt: "Hong Kong exchange photo" },
+    { file: "hksyu 6.jpg", alt: "Hong Kong exchange photo" }
   ],
   australia: [
+    { file: "aus grp 2.jpg", alt: "Canberra summer school group photo" },
     { file: "group.webp", alt: "Summer school group in Canberra" },
-    { file: "class.webp", alt: "Class at Charles Sturt University" },
-    { file: "card.webp", alt: "Card from the Canberra summer school" }
+    { file: "aust class.webp", alt: "Class at Charles Sturt University" },
+    { file: "card.webp", alt: "Card from the Canberra summer school" },
+    { file: "aus grp 4.jpg", alt: "Canberra summer school group photo" }
   ],
   hmlf: [
     { file: "viet hmlf.jpg", alt: "Keng Swee with a colleague at Harley Miller Law Firm in Ho Chi Minh City" }
