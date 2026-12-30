@@ -17,7 +17,6 @@ const experiencePhotos = {
     { file: "sipf-sg.webp", alt: "Singapore participants on the India programme" },
     { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" },
     { file: "sipf4.jpg", alt: "SIPF India Experience Programme photo 4" },
-    { file: "sipf5.jpg", alt: "SIPF India Experience Programme photo 5" },
     { file: "sipf6.jpg", alt: "SIPF India Experience Programme photo 6" }
   ],
   "hong-kong": [
