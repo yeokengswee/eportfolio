@@ -12,9 +12,13 @@ const experiencePhotos = {
   ],
   india: [
     { file: "sipf-group.webp", alt: "Group photo from the SIPF India Experience Programme" },
+    { file: "sipf2.jpg", alt: "SIPF India Experience Programme photo 2" },
     { file: "sipf-president.webp", alt: "With the SUSS president during the India programme" },
     { file: "sipf-sg.webp", alt: "Singapore participants on the India programme" },
-    { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" }
+    { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" },
+    { file: "sipf4.jpg", alt: "SIPF India Experience Programme photo 4" },
+    { file: "sipf5.jpg", alt: "SIPF India Experience Programme photo 5" },
+    { file: "sipf6.jpg", alt: "SIPF India Experience Programme photo 6" }
   ],
   "hong-kong": [
     { file: "hksyu 4.jpg", alt: "Hong Kong exchange photo" },
@@ -49,5 +53,12 @@ const experiencePhotos = {
   ttc: [
     { file: "ttc1.jpg", alt: "Group photo in front of a screen showing The Thriving Collective logo", caption: "Group photo" },
     { file: "ttc2.jpg", alt: "Group seated in a circle in a meeting room", caption: "Group seated together" }
+  ],
+  nco205: [
+    { file: "nco205 affinity mapping.JPG", alt: "Affinity mapping of user research findings for the self-checkout delivery solution", caption: "Affinity mapping" },
+    { file: "nco205 customer journey map.JPG", alt: "Customer journey map for grocery shopping with self-checkout and delivery", caption: "Customer journey map" },
+    { file: "nco205 prototype 1.JPG", alt: "Initial prototype of the self-checkout delivery solution", caption: "Prototype 1" },
+    { file: "nco205 prototype 2.1.JPG", alt: "Refined prototype of the self-checkout delivery solution, version 2.1", caption: "Prototype 2.1" },
+    { file: "nco205 prototype 2.2.JPG", alt: "Refined prototype of the self-checkout delivery solution, version 2.2", caption: "Prototype 2.2" }
   ]
 };
