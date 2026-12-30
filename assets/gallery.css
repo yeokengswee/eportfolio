@@ -1,0 +1,128 @@
+.gallery { min-width: 0; margin-bottom: 16px; }
+.gallery button, .photo-close {
+  display: grid;
+  place-items: center;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--green);
+  cursor: pointer;
+}
+.gallery button:focus-visible, .photo-close:focus-visible {
+  outline: 3px solid #cf903d;
+  outline-offset: -3px;
+}
+.photo-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--light);
+  touch-action: pan-y pinch-zoom;
+}
+.gallery .photo-open, .photo-stage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+.gallery .photo-prev, .gallery .photo-next, .photo-close {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--paper);
+  border-radius: 50%;
+  font: 30px/1 Arial, sans-serif;
+  box-shadow: 0 1px 6px #192b2833;
+}
+.photo-prev { left: 10px; }
+.photo-next { right: 10px; }
+.gallery .photo-prev:hover, .gallery .photo-next:hover, .photo-close:hover {
+  color: white;
+  background: var(--green);
+}
+.photo-dots { display: flex; justify-content: center; flex-wrap: wrap; }
+.photo-dots button { width: 26px; height: 30px; }
+.photo-dots button::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  box-sizing: border-box;
+}
+.photo-dots [aria-current="true"]::before { background: currentColor; }
+.photo-caption { text-align: center; font-size: .85rem; color: var(--muted); overflow-wrap: anywhere; }
+.photo-dots:empty + .photo-caption:not(:empty) { margin-top: 8px; }
+html:has(#lightbox[open]) { overflow: hidden; }
+#lightbox {
+  box-sizing: border-box;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  background: #102c26;
+}
+#lightbox .gallery { margin: 0; display: flex; flex-direction: column; height: 100%; padding: 56px 0 12px; }
+#lightbox .photo-stage { flex: 1; min-height: 0; aspect-ratio: auto; background: transparent; }
+#lightbox img { object-fit: contain; cursor: default; }
+#lightbox .photo-caption, #lightbox .photo-dots button { color: var(--paper); }
+#lightbox .photo-caption { padding: 0 16px; max-height: 20vh; overflow: auto; }
+.photo-close { right: 12px; top: 8px; transform: none; }
+@media print {
+  .gallery, #lightbox { display: none; }
+}
+
+/* Keep portrait photos inside the same frame as landscape photos. */
+.gallery .photo-open { position: absolute; inset: 0; }
+#global .gallery { margin-bottom: 0; }
+.practice-body .gallery { max-width: 480px; margin: 0 auto 12px; }
+.gallery[data-folder] .photo-stage { display: grid; grid-template-columns: 1fr 1fr; aspect-ratio: auto; background: transparent; }
+.gallery[data-folder] .photo-open {
+  position: relative;
+  grid-column: 1/-1;
+  aspect-ratio: 16/9;
+  height: auto;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--paper);
+}
+.gallery[data-folder] img { position: absolute; inset: 0; }
+.gallery[data-folder] .photo-prev, .gallery[data-folder] .photo-next {
+  position: static; transform: none; box-shadow: none; background: transparent; color: var(--green);
+  width: 44px; height: 44px;
+}
+.gallery[data-folder] .photo-next { justify-self: end; }
+.gallery[data-folder] .photo-dots { position: relative; margin: -44px 44px 0; }
+.gallery[data-folder] .photo-dots button { width: 36px; height: 44px; }
+.gallery[data-folder] .photo-dots:empty { margin: 0; }
+#global .gallery:not([hidden]) + details summary { padding-top: 8px; }
+#global .gallery:not([hidden]) + details summary::after { top: 6px; }
+@media (max-width: 690px) {
+  #global summary::after { top: 14px; right: 16px; }
+  .gallery .photo-prev, .gallery .photo-next, .photo-close { width: 44px; height: 44px; }
+}
+
+.practice-with-photos { margin-left: 0; display: flow-root; }
+.practice-with-photos .reflection-title {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.practice-with-photos .gallery .photo-open { aspect-ratio: 4 / 3; }
+.practice-with-photos .experience-block h4 { margin-top: 0; }
+.practice-with-photos .experience-block:nth-child(3) { clear: both; }
+@media (min-width: 851px) {
+  .practice-text > .experience-block:nth-child(-n+2) { display: flow-root; }
+  .practice-with-photos .gallery {
+    float: left;
+    width: 36%;
+    margin: 0 24px 8px 0;
+  }
+  .practice-with-photos .gallery .photo-open { aspect-ratio: 5 / 4; }
+}
