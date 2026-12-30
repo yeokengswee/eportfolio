@@ -131,6 +131,13 @@
 /* ---- Shared collapsible entry card (collapsed by default) ---- */
 .entry-stack{display:grid;gap:14px}
 .entry-stack>.entry{align-self:start}
+.pro-timeline{gap:0;grid-template-columns:minmax(0,1fr)}
+.tl-item{min-width:0}
+.tl-item{position:relative;padding:0 0 14px 40px}
+.tl-item::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:var(--line-strong)}
+.tl-item:first-child::before{top:48px}
+.tl-item:last-child::before{bottom:auto;height:48px}
+.tl-item::after{content:"";position:absolute;left:3px;top:41px;width:14px;height:14px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px var(--paper)}
 .entry{border:1px solid var(--line);border-radius:8px;background:var(--white);overflow:hidden}
 .entry>summary{display:flex;align-items:center;gap:16px;padding:18px 20px;cursor:pointer;list-style:none}
 .entry>summary::-webkit-details-marker{display:none}
@@ -172,6 +179,8 @@
   .entry>summary{padding:16px}
   .entry-body{padding:4px 16px 18px}
   .entry-head .company-logo{width:72px;height:48px}
+  .tl-item:first-child::before{top:29px}
+  .tl-item::after{top:22px}
 }
 .development ol{margin:16px 0;padding-left:1.4em}
 .development li{margin:10px 0;padding-left:4px}
@@ -412,8 +421,8 @@
 <h2>Professional experiences</h2>
 <p class="section-intro">Four roles, read in order. I moved from operating controls at SMBC, to strategic risk governance at FWD, to assurance at PwC, and then to legal compliance at Harley Miller Law Firm.</p>
 
-<div class="entry-stack">
-<details class="entry">
+<div class="entry-stack pro-timeline">
+<div class="tl-item"><details class="entry">
 <summary class="entry-head"><div class="company-logo smbc"><img src="assets/logos/smbc.png" alt="SMBC logo" loading="lazy"></div><span class="entry-title"><h3>Sumitomo Mitsui Banking Corporation (SMBC)</h3><p class="prof-meta">Technology governance and control · May – Nov 2024 · Singapore</p></span></summary>
 <div class="entry-body">
 <div class="entry-grid">
@@ -426,9 +435,9 @@
 <p class="connections"><strong>Academic connection:</strong> CSS225 (access control, least privilege and risk management frameworks)</p>
 <ul class="competencies"><li>Critical Thinking</li><li>Creativity and Innovation</li><li>Collaboration</li></ul>
 </div>
-</details>
+</details></div>
 
-<details class="entry">
+<div class="tl-item"><details class="entry">
 <summary class="entry-head"><div class="company-logo fwd"><img src="assets/logos/fwd.png" alt="FWD logo" loading="lazy"></div><span class="entry-title"><h3>FWD Insurance</h3><p class="prof-meta">Information security risk and governance · May – Aug 2025 · Singapore</p></span></summary>
 <div class="entry-body">
 <div class="entry-grid">
@@ -441,9 +450,9 @@
 <p class="connections"><strong>Academic connections:</strong> PSS205 and CSS225. My subsequent interest in policy compliance connects to PSS499 (see Academic Work).</p>
 <ul class="competencies"><li>Communication</li><li>Critical Thinking</li><li>Interdisciplinary Thinking</li></ul>
 </div>
-</details>
+</details></div>
 
-<details class="entry">
+<div class="tl-item"><details class="entry">
 <summary class="entry-head"><div class="company-logo pwc"><img src="assets/logos/pwc.png" alt="PwC logo" loading="lazy"></div><span class="entry-title"><h3>PricewaterhouseCoopers (PwC) Singapore</h3><p class="prof-meta">Assurance services, technology risk management · Oct 2025 – Jan 2026 · Singapore</p></span></summary>
 <div class="entry-body">
 <div class="entry-grid no-media">
@@ -456,9 +465,9 @@
 <p class="connections"><strong>Academic connections:</strong> CSS225 and PSS205</p>
 <ul class="competencies"><li>Critical Thinking</li><li>Communication</li><li>Resilience and Adaptability</li></ul>
 </div>
-</details>
+</details></div>
 
-<details class="entry">
+<div class="tl-item"><details class="entry">
 <summary class="entry-head"><div class="company-logo hmlf"><img src="assets/logos/hmlf.png" alt="Harley Miller Law Firm logo" loading="lazy"></div><span class="entry-title"><h3>Harley Miller Law Firm (HMLF)</h3><p class="prof-meta">Legal compliance and legal technology · Jun – Aug 2026 · Ho Chi Minh City, Vietnam</p></span></summary>
 <div class="entry-body">
 <div class="entry-grid">
@@ -470,7 +479,7 @@
 <p class="connections"><strong>Academic connections:</strong> GED219, PSS205 and OGP103</p>
 <ul class="competencies"><li>Interdisciplinary Thinking</li><li>Global and Sustainable Citizenship</li><li>Resilience and Adaptability</li></ul>
 </div>
-</details>
+</details></div>
 </div>
 
 <div class="synthesis development"><h3>How the roles connect</h3>
