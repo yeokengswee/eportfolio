@@ -41,9 +41,9 @@
 .nco212-col{min-width:0}
 .nco212-col>p{margin:0 0 10px}
 .nco212-video{width:100%;max-width:300px;max-height:none;aspect-ratio:9/16;height:auto;object-fit:cover;margin:0;background:#000}
-@media(max-width:690px){.nco212-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:850px){.nco212-grid{grid-template-columns:minmax(0,1fr)}}
 .nco205-text>p{margin:0 0 10px}
-@media(max-width:690px){.nco112-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:850px){.nco112-grid{grid-template-columns:minmax(0,1fr)}}
 .preview-actions button{display:inline-flex;align-items:center;justify-content:center;flex:1 0 auto;min-height:40px;padding:7px 10px;border:1px solid var(--green);border-radius:4px;background:var(--white);color:var(--green);font:inherit;font-size:.82rem;font-weight:650;cursor:pointer}.preview-actions button.primary{color:var(--on-green);background:var(--green)}.preview-actions button:hover{text-decoration:underline}.preview-actions button:focus-visible{outline:3px solid #b87921;outline-offset:2px}.work-list details.doc-preview{background:var(--tint);border:1px solid var(--line);padding:0 12px;margin:14px 0 8px}.work-list details.doc-preview summary{font-size:.86rem;padding:12px 0;color:var(--green)}.preview-text{max-height:300px;overflow:auto;padding:12px 1px 15px;font-size:.87rem;overflow-wrap:anywhere;color:var(--ink)}.preview-text p{margin:0 0 10px}.preview-text p:last-child{margin:0}.preview-label{color:var(--muted);font-size:.76rem;margin:0 0 7px}.file-note{font-size:.77rem;color:var(--muted);margin-top:8px}@media(max-width:690px){.company-logo{width:100px;height:64px}.preview-actions a{flex:1 0 auto;justify-content:center}.preview-text{max-height:250px}}
 .hero-layout{display:flex;align-items:center;gap:4%}
 .hero-layout>div{flex:1;min-width:0}
@@ -301,6 +301,9 @@
 .synthesis-statement .pj-label{margin:0 0 6px}
 #reflection h3{margin-top:36px}
 #reflection h3:first-of-type{margin-top:0}
+.reflection-text{margin:0 0 36px;max-width:none}
+.reflection-text p{margin:0 0 14px}
+.reflection-text p:last-child{margin-bottom:0}
 .identity-fixed .card,.goals-fixed .card{height:100%;display:flex;flex-direction:column}
 .identity-fixed .card h4,.goals-fixed .card h4{margin:0 0 8px;font-size:1.05rem;color:var(--green)}
 .goals-fixed .card p{margin:0 0 10px}
@@ -313,8 +316,9 @@
   .about-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .about-card{padding:22px 16px}
   .about-grid .about-card h3{white-space:nowrap;font-size:.8rem;letter-spacing:-.01em}
-  .about-grid .about-stat{font-size:1rem;min-height:2.6em}
+  .about-grid .about-stat{font-size:1rem}
 }
+@media(min-width:621px){.about-grid .about-stat{min-height:calc(2.6em + 13px)}}
 @media(min-width:1001px) and (max-width:1199px){.about-grid .about-stat{font-size:.88rem}}
 .about-icon{width:38px;height:38px;border-radius:50%;background:var(--light);color:var(--green);display:grid;place-items:center;flex:none;align-self:start}
 .about-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -550,7 +554,7 @@
 <details class="entry ce-entry is-vis">
 <summary class="entry-head"><span class="entry-title"><span class="ce-kicker">International research and social advocacy</span><span class="entry-name">Virtual International Collaboration Projects (VIS)</span><span class="prof-meta">Singapore University of Social Sciences (SUSS) and The Hague University of Applied Sciences (THUAS) · Nov 2023 – Feb 2024</span></span></summary>
 <div class="entry-body">
-<h2 class="pj-title">Technology-Facilitated Sexual Violence Among Student Communities in The Hague and Singapore</h2>
+<h3 class="pj-title">Technology-Facilitated Sexual Violence Among Student Communities in The Hague and Singapore</h3>
 
 <dl class="pj-stats pj-stats--4">
 <div><dt>Survey participants</dt><dd>248</dd></div>
@@ -609,7 +613,7 @@
 <details class="entry ce-entry is-nie">
 <summary class="entry-head"><span class="entry-title"><span class="ce-kicker">Service-learning and community engagement</span><span class="entry-name">NIE301 — Learning with Communities</span><span class="prof-meta">The Thriving Collective · Jul 2026 semester</span></span></summary>
 <div class="entry-body">
-<h2 class="pj-title">From Connection to Thriving</h2>
+<h3 class="pj-title">From Connection to Thriving</h3>
 
 <dl class="pj-stats pj-stats--2">
 <div><dt>Needs assessment responses</dt><dd>70+</dd></div>
