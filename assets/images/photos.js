@@ -68,12 +68,12 @@ const experiencePhotos = {
   "pss-ig": [
     { file: "pss-ig 1.jpg", alt: "Group of students and staff standing in a meeting room in front of a screen that reads SUSS students visit to Axis Communications", caption: "Visit to Axis Communications" },
     { file: "pss-ig 2.jpg", alt: "Group of students and staff posing in front of a HATCH sign in an office space", caption: "Visit to Singapore's public safety innovation centre: HATCH" },
-    { file: "pss-ig 3.jpg", alt: "Large group of students and staff posing in a hotel corridor beneath Heliconia and Hibiscus room signs", caption: "Visit to security infrastructure at Marina Bay Sands Singapore (MBS)" },
-    { file: "pss-ig 4.jpg", alt: "Group of students and staff posing in front of an MPA Singapore sign", caption: "Visit to Maritime & Port Authority Of Singapore (MPA) Singapore" },
+    { file: "pss-ig 3.jpg", alt: "Large group of students and staff posing in a hotel corridor beneath Heliconia and Hibiscus room signs", caption: "Marina Bay Sands learning journey exploring integrated resort security management and behind-the-scenes security operations" },
+    { file: "pss-ig 4.jpg", alt: "Group of students and staff posing in front of an MPA Singapore sign", caption: "Visit to Maritime & Port Authority Of Singapore (MPA)" },
     { file: "pss-ig 5.jpg", alt: "Group of students seated on a stage in front of a Pixels and Possibilities screen", caption: "Pixels and Possibilities (international esports and online-safety symposium)" }
   ],
   "asis": [
-    { file: "asis 4.jpg", alt: "Group of participants giving thumbs up in a meeting room in front of an ASIS Singapore certification banner", caption: "Next Gen Security Professionals Program, Session 1" },
+    { file: "asis 4.jpg", alt: "Group of participants giving thumbs up in a meeting room in front of an ASIS Singapore certification banner", caption: "Next Gen Security Professionals Programme, Session 1" },
     { file: "asis 1.jpg", alt: "Group of students and ASIS members in front of a screen showing the ASIS Singapore Chapter Student Wing logo", caption: "Visit to Mastercard Experience Center" },
     { file: "asis 2.jpg", alt: "Three men posing in front of a screen for the ASIS Q3 Networking Dinner", caption: "Q3 Networking Dinner, 19 September 2024" },
     { file: "asis 3.jpg", alt: "Group of students standing beside a dinner table in a function room", caption: "Chapter Q4 AGM & Networking" }
@@ -86,6 +86,8 @@ const experiencePhotos = {
     { file: "oda-ig 1.jpg", alt: "Group of students smiling and posing on a bouldering wall covered in coloured holds", caption: "Bouldering" },
     { file: "oda-ig 3.jpg", alt: "Four men posing in front of an outdoor climbing wall, one holding an orange helmet and climbing harness", caption: "Singapore National Climbing Standard (SNCS) Level 1 Course (foundational top-rope climbing and belaying certification)" },
     { file: "oda-ig 4.jpg", alt: "Climber on an outdoor climbing wall on a rope, with a belayer in a red shirt and a spotter in a blue shirt watching", caption: "Singapore National Climbing Standard (SNCS) Level 1 Course (foundational top-rope climbing and belaying certification)" },
-    { file: "oda-ig 5.jpg", alt: "Group of participants in black and colourful shirts holding up certificates in front of kayak racks", caption: "1 Star Kayaking Award" }
+    { file: "oda-ig 5.jpg", alt: "Group of participants in black and colourful shirts holding up certificates in front of kayak racks", caption: "1 Star Kayaking Award" },
+    { file: "oda-ig 6.jpg", alt: "Group of cyclists in SMU, SIT and NUS shirts posing on a tree-lined park path beside a bicycle rack", caption: "Cycling with SMU, SIT, and NUS ODA members" },
+    { file: "oda-ig 7.jpg", alt: "Group of students in red, navy and green shirts posing together at night by the water with city lights behind them", caption: "Cycling with SMU, SIT, and NUS ODA members" }
   ]
 };
