@@ -4,11 +4,14 @@
 const experiencePhotos = {
   fwd: [
     { file: "fwd office 1.jpeg", alt: "Keng Swee at the FWD Singapore reception desk" },
-    { file: "fwd office 2.jpeg", alt: "Group photo with colleagues at the FWD Singapore office" }
+    { file: "fwd office 2.jpeg", alt: "Group photo with colleagues at the FWD Singapore office" },
+    { file: "fwd community care 1.jpg", alt: "Group of volunteers in orange Community Care shirts posing beside a bin and blue bags of collected rubbish in a park by the sea" },
+    { file: "fwd community care 2.jpg", alt: "Group of colleagues in orange Community Care shirts posing in front of a Global Citizens wall" }
   ],
   smbc: [
     { file: "smbc bg photo 1.jpeg", alt: "Keng Swee beside the SMBC and Japan Research Institute signs" },
-    { file: "smbc bg photo 2.jpeg", alt: "Group photo with colleagues at the SMBC office" }
+    { file: "smbc bg photo 2.jpeg", alt: "Group photo with colleagues at the SMBC office" },
+    { file: "smbc bg photo 3.jpeg", alt: "Four people holding Go Kamiji, Go Hiroshi and GO signs with Japan, Singapore and Olympic flags in front of the SMBC and Japan Research Institute wall" }
   ],
   india: [
     { file: "sipf-group.webp", alt: "Group photo from the SIPF India Experience Programme" },
@@ -40,7 +43,8 @@ const experiencePhotos = {
   ],
   vietnam: [
     { file: "ibsp-2.webp", alt: "Vietnam IBSP participants" },
-    { file: "ibsp-1.webp", alt: "Industry-Based Study Programme in Vietnam" }
+    { file: "ibsp-1.webp", alt: "Industry-Based Study Programme in Vietnam" },
+    { file: "vietnam 3.jpg", alt: "Group of students smiling and making peace signs at a street-side table at night in Vietnam" }
   ],
   vis: [
     { file: "vis1.jpg", alt: "Cover slide for the TFSV research project, Virtuele Internationale Samenwerking (VIS)", caption: "Project cover" },
@@ -50,8 +54,9 @@ const experiencePhotos = {
     { file: "vis5.jpg", alt: "Two quotations about the VIS project", caption: "Reflections on the project" }
   ],
   ttc: [
-    { file: "ttc1.jpg", alt: "Group photo in front of a screen showing The Thriving Collective logo", caption: "Group photo" },
-    { file: "ttc2.jpg", alt: "Group seated in a circle in a meeting room", caption: "Group seated together" }
+    { file: "ttc3.jpg", alt: "Group of students and family members seated around a dinner table in a restaurant, smiling for the camera", caption: "Mama's Match" },
+    { file: "ttc1.jpg", alt: "Group photo in front of a screen showing The Thriving Collective logo", caption: "Mamas Huddle" },
+    { file: "ttc2.jpg", alt: "Group seated in a circle in a meeting room", caption: "Mamas Huddle (2)" }
   ],
   nco205: [
     { file: "nco205 affinity mapping.JPG", alt: "Affinity mapping of user research findings for the self-checkout delivery solution", caption: "Affinity mapping" },
@@ -59,5 +64,28 @@ const experiencePhotos = {
     { file: "nco205 prototype 1.JPG", alt: "Initial prototype of the self-checkout delivery solution", caption: "Prototype 1" },
     { file: "nco205 prototype 2.1.JPG", alt: "Refined prototype of the self-checkout delivery solution, version 2.1", caption: "Prototype 2.1" },
     { file: "nco205 prototype 2.2.JPG", alt: "Refined prototype of the self-checkout delivery solution, version 2.2", caption: "Prototype 2.2" }
+  ],
+  "pss-ig": [
+    { file: "pss-ig 1.jpg", alt: "Group of students and staff standing in a meeting room in front of a screen that reads SUSS students visit to Axis Communications", caption: "Visit to Axis Communications" },
+    { file: "pss-ig 2.jpg", alt: "Group of students and staff posing in front of a HATCH sign in an office space", caption: "Visit to Singapore's public safety innovation centre: HATCH" },
+    { file: "pss-ig 3.jpg", alt: "Large group of students and staff posing in a hotel corridor beneath Heliconia and Hibiscus room signs", caption: "Visit to security infrastructure at Marina Bay Sands Singapore (MBS)" },
+    { file: "pss-ig 4.jpg", alt: "Group of students and staff posing in front of an MPA Singapore sign", caption: "Visit to Maritime & Port Authority Of Singapore (MPA) Singapore" },
+    { file: "pss-ig 5.jpg", alt: "Group of students seated on a stage in front of a Pixels and Possibilities screen", caption: "Pixels and Possibilities (international esports and online-safety symposium)" }
+  ],
+  "asis": [
+    { file: "asis 4.jpg", alt: "Group of participants giving thumbs up in a meeting room in front of an ASIS Singapore certification banner", caption: "Next Gen Security Professionals Program, Session 1" },
+    { file: "asis 1.jpg", alt: "Group of students and ASIS members in front of a screen showing the ASIS Singapore Chapter Student Wing logo", caption: "Visit to Mastercard Experience Center" },
+    { file: "asis 2.jpg", alt: "Three men posing in front of a screen for the ASIS Q3 Networking Dinner", caption: "Q3 Networking Dinner, 19 September 2024" },
+    { file: "asis 3.jpg", alt: "Group of students standing beside a dinner table in a function room", caption: "Chapter Q4 AGM & Networking" }
+  ],
+  "aisp": [
+    { file: "aisp 1.jpg", alt: "Four panellists seated in front of a screen reading AiSP LITE SIG Meetup, with one speaker holding a microphone", caption: "AiSP Legal Investigative Technology Experts (LITE) Meetup" }
+  ],
+  "oda-ig": [
+    { file: "oda-ig 2.jpg", alt: "Group of students and staff posing together at a bouldering gym", caption: "Bouldering" },
+    { file: "oda-ig 1.jpg", alt: "Group of students smiling and posing on a bouldering wall covered in coloured holds", caption: "Bouldering" },
+    { file: "oda-ig 3.jpg", alt: "Four men posing in front of an outdoor climbing wall, one holding an orange helmet and climbing harness", caption: "Singapore National Climbing Standard (SNCS) Level 1 Course (foundational top-rope climbing and belaying certification)" },
+    { file: "oda-ig 4.jpg", alt: "Climber on an outdoor climbing wall on a rope, with a belayer in a red shirt and a spotter in a blue shirt watching", caption: "Singapore National Climbing Standard (SNCS) Level 1 Course (foundational top-rope climbing and belaying certification)" },
+    { file: "oda-ig 5.jpg", alt: "Group of participants in black and colourful shirts holding up certificates in front of kayak racks", caption: "1 Star Kayaking Award" }
   ]
 };
