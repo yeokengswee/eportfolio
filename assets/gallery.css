@@ -44,8 +44,8 @@
   color: var(--on-green);
   background: var(--green);
 }
-.photo-dots { display: flex; justify-content: center; flex-wrap: wrap; }
-.photo-dots button { width: 26px; height: 30px; }
+.photo-dots { display: flex; justify-content: center; flex-wrap: nowrap; min-width: 0; }
+.photo-dots button { flex: 0 1 26px; min-width: 12px; width: 26px; height: 30px; }
 .photo-dots button::before {
   content: "";
   width: 8px;
@@ -100,7 +100,7 @@ html:has(#lightbox[open]) { overflow: hidden; }
 }
 .gallery[data-folder] .photo-next { justify-self: end; }
 .gallery[data-folder] .photo-dots { position: relative; margin: -44px 44px 0; }
-.gallery[data-folder] .photo-dots button { width: 36px; height: 44px; }
+.gallery[data-folder] .photo-dots button { flex: 0 1 36px; min-width: 12px; width: 36px; height: 44px; }
 .gallery[data-folder] .photo-dots:empty { margin: 0; }
 #global .gallery:not([hidden]) + details summary { padding-top: 8px; }
 #global .gallery:not([hidden]) + details summary::after { top: 6px; }
