@@ -31,7 +31,9 @@ const experiencePhotos = {
     { file: "campus.webp", alt: "Keng Swee at the entrance to Hong Kong Shue Yan University" },
     { file: "china.webp", alt: "Visit to mainland China during the Hong Kong exchange" },
     { file: "hksyu 5.jpg", alt: "Exchange students gathered around a dining table for a meal, taking a selfie" },
-    { file: "hksyu 6.jpg", alt: "Group selfie of exchange students on a city street at night" }
+    { file: "hksyu 6.jpg", alt: "Group selfie of exchange students on a city street at night" },
+    { file: "hk-passports.jpg", alt: "Two young men at a station with a 'To Hong Kong' sign behind them, holding up their Singapore and South Korean passports" },
+    { file: "hk-brazier.jpg", alt: "Two friends laughing together while sitting on stools beside a charcoal brazier indoors" }
   ],
   australia: [
     { file: "aus grp 2.jpg", alt: "Canberra summer school group photo" },
