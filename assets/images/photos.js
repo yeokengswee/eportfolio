@@ -20,7 +20,9 @@ const experiencePhotos = {
     { file: "sipf-sg.webp", alt: "Singapore participants on the India programme" },
     { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" },
     { file: "sipf4.jpg", alt: "Participants practising seated meditation in a bright yoga studio during the India programme" },
-    { file: "sipf6.jpg", alt: "Participants watching a clay modelling demonstration in a studio workshop during the India programme" }
+    { file: "sipf6.jpg", alt: "Participants watching a clay modelling demonstration in a studio workshop during the India programme" },
+    { file: "sipf-aarti.jpg", alt: "A woman in a pink outfit holds a lit diya and blesses a young man at a doorway in a wood-panelled room" },
+    { file: "sipf-festive.jpg", alt: "Five people in festive Indian attire with marigold garlands at a decorated restaurant with fairy lights" }
   ],
   "hong-kong": [
     { file: "hksyu 4.jpg", alt: "Exchange students posing in front of red Lunar New Year decorations at a street market" },
