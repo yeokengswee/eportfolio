@@ -15,21 +15,21 @@ const experiencePhotos = {
   ],
   india: [
     { file: "sipf-group.webp", alt: "Group photo from the SIPF India Experience Programme" },
-    { file: "sipf2.jpg", alt: "SIPF India Experience Programme photo 2" },
+    { file: "sipf2.jpg", alt: "Group of participants with the High Commission of India's 75th Republic Day backdrop in Singapore" },
     { file: "sipf-president.webp", alt: "With the SUSS president during the India programme" },
     { file: "sipf-sg.webp", alt: "Singapore participants on the India programme" },
     { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" },
-    { file: "sipf4.jpg", alt: "SIPF India Experience Programme photo 4" },
-    { file: "sipf6.jpg", alt: "SIPF India Experience Programme photo 6" }
+    { file: "sipf4.jpg", alt: "Participants practising seated meditation in a bright yoga studio during the India programme" },
+    { file: "sipf6.jpg", alt: "Participants watching a clay modelling demonstration in a studio workshop during the India programme" }
   ],
   "hong-kong": [
-    { file: "hksyu 4.jpg", alt: "Hong Kong exchange photo" },
+    { file: "hksyu 4.jpg", alt: "Exchange students posing in front of red Lunar New Year decorations at a street market" },
     { file: "group.webp", alt: "Exchange students holding their workshop creations" },
     { file: "night.webp", alt: "Group selfie beside a red Hong Kong taxi at night" },
     { file: "campus.webp", alt: "Keng Swee at the entrance to Hong Kong Shue Yan University" },
     { file: "china.webp", alt: "Visit to mainland China during the Hong Kong exchange" },
-    { file: "hksyu 5.jpg", alt: "Hong Kong exchange photo" },
-    { file: "hksyu 6.jpg", alt: "Hong Kong exchange photo" }
+    { file: "hksyu 5.jpg", alt: "Exchange students gathered around a dining table for a meal, taking a selfie" },
+    { file: "hksyu 6.jpg", alt: "Group selfie of exchange students on a city street at night" }
   ],
   australia: [
     { file: "aus grp 2.jpg", alt: "Canberra summer school group photo" },

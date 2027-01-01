@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeokengswee.github.io/eportfolio/sitemap.xml
