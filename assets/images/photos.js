@@ -14,8 +14,8 @@ const experiencePhotos = {
     { file: "smbc bg photo 3.jpeg", alt: "Four people holding Go Kamiji, Go Hiroshi and GO signs with Japan, Singapore and Olympic flags in front of the SMBC and Japan Research Institute wall" }
   ],
   india: [
-    { file: "sipf-group.webp", alt: "Group photo from the SIPF India Experience Programme" },
     { file: "sipf2.jpg", alt: "Group of participants with the High Commission of India's 75th Republic Day backdrop in Singapore" },
+    { file: "sipf-group.webp", alt: "Group photo from the SIPF India Experience Programme" },
     { file: "sipf-president.webp", alt: "With the SUSS president during the India programme" },
     { file: "sipf-sg.webp", alt: "Singapore participants on the India programme" },
     { file: "sipf-party.webp", alt: "Celebration with fellow SIPF participants" },
