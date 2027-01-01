@@ -96,7 +96,7 @@
 .linkedin-link:focus-visible{outline:3px solid #b87921;outline-offset:3px}
 .linkedin-link svg{width:17px;height:17px;fill:currentColor}
 :root[data-theme="dark"] .company-logo{background:#f4f6f3}
-:root[data-theme="dark"] .cca-entry .company-logo.cca{background:#f4f6f3;border-radius:6px;padding:2px 8px;justify-content:center}
+:root[data-theme="dark"] .cca-entry .company-logo.cca{background:#f4f6f3;border-radius:6px;padding:4px 6px;justify-content:center}
 .theme-toggle .icon-sun{display:none}
 :root[data-theme="dark"] .theme-toggle .icon-sun{display:block}
 :root[data-theme="dark"] .theme-toggle .icon-moon{display:none}
@@ -198,8 +198,10 @@
 .entry-name{font-size:1.1rem;font-weight:650;line-height:1.3;color:var(--ink)}
 .entry-title .prof-meta{margin:0;font-size:.9rem;color:var(--muted);line-height:1.4}
 .entry-title .ce-kicker{margin:0;font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
-.entry-head .company-logo{width:96px;height:60px}
-.entry-head .company-logo img{max-height:100%;width:auto}
+.entry-head .company-logo{width:122px;height:68px}
+.entry-head .company-logo img{width:auto;height:auto;max-width:100px;max-height:50px;object-fit:contain;object-position:center;transform:none}
+.entry-head .company-logo img[src$="smbc.png"]{max-width:110px}
+.entry-head .company-logo img[src$="hmlf.png"]{max-width:120px;max-height:60px}
 .entry-body{padding:6px 20px 22px;border-top:1px solid var(--line)}
 .entry-body .entry-theme{margin:14px 0 0;font-size:1.1rem;color:var(--ink)}
 .entry-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:start;margin:16px 0 4px}
@@ -229,7 +231,10 @@
 @media(max-width:690px){
   .entry>summary{padding:16px}
   .entry-body{padding:4px 16px 18px}
-  .entry-head .company-logo{width:72px;height:48px}
+  .entry-head .company-logo{width:86px;height:54px}
+  .entry-head .company-logo img{max-width:74px;max-height:40px}
+  .entry-head .company-logo img[src$="smbc.png"]{max-width:82px}
+  .entry-head .company-logo img[src$="hmlf.png"]{max-width:84px;max-height:44px}
   .tl-item:first-child::before{top:29px}
   .tl-item::after{top:22px}
 }
@@ -291,14 +296,15 @@
 .cca-entry .gallery{margin:12px 0 4px}
 .cca-entry .photo-dots:empty + .photo-caption:not(:empty){margin-top:0}
 @media(min-width:851px){.cca-entry .gallery[data-folder] .photo-stage{grid-template-rows:auto 44px}}
-.cca-entry .company-logo.cca{width:130px;min-width:130px;max-width:130px;height:52px;justify-content:center;border:0;border-radius:0;background:none;overflow:visible}
-.cca-entry .company-logo.cca img{width:auto;height:auto;max-width:116px;max-height:44px;object-fit:contain;object-position:center}
+.cca-entry .company-logo.cca{width:130px;min-width:130px;max-width:130px;height:60px;justify-content:center;border:0;border-radius:0;background:none;overflow:visible}
+.cca-entry .company-logo.cca img{width:auto;height:auto;max-width:116px;max-height:50px;object-fit:contain;object-position:center}
+.cca-entry .company-logo.cca img[src$="aisp.png"]{max-width:118px;max-height:46px}
 .cca-entry>summary{gap:10px;padding-right:16px}
 .cca-entry .competencies{margin-top:12px}
 @media(min-width:851px){.cca-entry .entry-body>p{min-height:6.6em}}
 .cca-entry .entry-title h3{display:block;white-space:normal;overflow:visible;font-size:.95rem;line-height:1.3;overflow-wrap:normal}
 @media(max-width:690px){.cca-entry .entry-title h3{font-size:.95rem}}
-@media(max-width:690px){.cca-entry .company-logo.cca{width:78px;min-width:78px;max-width:78px;height:48px}.cca-entry .company-logo.cca img{max-width:64px;max-height:38px}}
+@media(max-width:690px){.cca-entry .company-logo.cca{width:88px;min-width:88px;max-width:88px;height:54px}.cca-entry .company-logo.cca img{max-width:76px;max-height:42px}.cca-entry .company-logo.cca img[src$="aisp.png"]{max-width:76px;max-height:32px}}
 
 /* ---- Project accents: each card has its own colour, consistent with the palette ---- */
 .entry.ce-entry{border-left:4px solid var(--accent,var(--green))}
